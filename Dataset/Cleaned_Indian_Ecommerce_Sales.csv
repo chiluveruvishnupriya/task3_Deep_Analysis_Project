@@ -1,0 +1,21 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,City,State,Category,Product,Quantity,Sales,Discount,Profit
+ORD0001,2026-07-13,C001,Jagrati Balakrishnan,Pali,Uttarakhand,Furniture,Printer,5,21364,0,1450
+ORD0002,2026-02-08,C002,Mekhala Dhillon,Kanpur,Nagaland,Furniture,Printer,4,8211,0,5982
+ORD0003,2025-12-12,C003,Gaurangi Atwal,Noida,Tamil Nadu,Office Supplies,Laptop,3,36420,0,1252
+ORD0004,2026-01-13,C004,Bachittar Sampath,New Delhi,Himachal Pradesh,Electronics,Chair,1,26026,0,7862
+ORD0005,2026-02-28,C005,Hredhaan Sabharwal,Saharsa,Haryana,Electronics,Laptop,4,47848,0,6572
+ORD0006,2026-05-26,C006,Rishi Setty,Avadi,Madhya Pradesh,Electronics,Notebook,5,9302,5,6060
+ORD0007,2026-01-08,C007,Onveer Chowdhury,Bidhannagar,Odisha,Office Supplies,Mobile,5,40076,10,7965
+ORD0008,2026-03-04,C008,Thomas Shere,Malda,Bihar,Office Supplies,Mobile,5,26545,15,7544
+ORD0009,2025-10-28,C009,Janaki Kakar,Darbhanga,Manipur,Furniture,Mobile,1,56138,0,7546
+ORD0010,2025-12-02,C010,Alka Buch,Madanapalle,Rajasthan,Electronics,Mobile,1,5865,10,5172
+ORD0011,2025-12-10,C011,Noah Mistry,Amravati,Sikkim,Electronics,Laptop,5,20512,10,2610
+ORD0012,2025-12-13,C012,Yashvi Barad,Sambhal,Rajasthan,Electronics,Printer,1,25694,15,4865
+ORD0013,2025-08-31,C013,Balendra Basak,Phagwara,Madhya Pradesh,Furniture,Printer,1,3095,0,4943
+ORD0014,2026-05-05,C014,Balendra Kant,Nagercoil,Nagaland,Electronics,Laptop,4,32671,10,7856
+ORD0015,2025-11-05,C015,Kabir Radhakrishnan,Chandrapur,Assam,Furniture,Laptop,4,49132,15,280
+ORD0016,2025-10-13,C016,Yochana Kari,Gurgaon,Goa,Electronics,Printer,3,37558,15,524
+ORD0017,2026-05-10,C017,Yashoda Wadhwa,Bharatpur,Uttarakhand,Office Supplies,Mobile,4,19000,5,2886
+ORD0018,2025-12-25,C018,Urmi Gour,Tiruvottiyur,Goa,Furniture,Laptop,1,9683,5,1466
+ORD0019,2026-05-04,C019,Waida Natarajan,Kochi,Telangana,Electronics,Mobile,5,35704,0,7394
+ORD0020,2026-02-06,C020,Falguni Sibal,Gangtok,Sikkim,Electronics,Laptop,3,24642,15,3954

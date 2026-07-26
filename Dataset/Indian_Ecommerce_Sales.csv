@@ -1,0 +1,21 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,City,State,Category,Product,Quantity,Sales,Discount,Profit
+ORD0001,2025-12-24,C001,Ladli Taneja,Ujjain,Tamil Nadu,Furniture,Mobile,3,46645,5,6586
+ORD0002,2025-08-12,C002,Ranveer Loyal,Hazaribagh,Karnataka,Electronics,Laptop,2,57319,0,312
+ORD0003,2026-06-23,C003,George Ganguly,Dhanbad,Tripura,Furniture,Printer,1,37722,0,1154
+ORD0004,2026-01-18,C004,Hema Joshi,Aizawl,Uttarakhand,Electronics,Notebook,3,55105,15,4855
+ORD0005,2025-09-21,C005,Mitesh Venkataraman,Kamarhati,Haryana,Electronics,Notebook,2,16695,10,6660
+ORD0006,2026-07-17,C006,Anika Nagarajan,Ramgarh,Nagaland,Office Supplies,Chair,2,17304,10,3293
+ORD0007,2026-02-22,C007,Advika Wali,Mehsana,Goa,Office Supplies,Chair,2,50547,5,3706
+ORD0008,2026-03-06,C008,Gopal Buch,Bettiah,Assam,Furniture,Laptop,2,24554,0,1737
+ORD0009,2026-02-27,C009,Luke Parekh,Bareilly,Tripura,Electronics,Notebook,4,56933,15,5610
+ORD0010,2025-12-04,C010,Ishaan Mitter,Agra,Haryana,Furniture,Printer,3,35352,0,3932
+ORD0011,2026-03-18,C011,Alka Chandra,Bidhannagar,Uttarakhand,Electronics,Mobile,4,39812,5,5611
+ORD0012,2026-07-22,C012,Nicholas Bansal,Aurangabad,Bihar,Office Supplies,Chair,4,3600,15,4212
+ORD0013,2025-08-25,C013,Pahal Kant,Guna,Uttar Pradesh,Furniture,Chair,3,45274,10,6095
+ORD0014,2025-08-15,C014,Vamakshi Sem,Buxar,Telangana,Office Supplies,Chair,1,6467,5,494
+ORD0015,2026-01-28,C015,Amara Bawa,Ambarnath,Rajasthan,Electronics,Chair,4,35442,5,2197
+ORD0016,2025-09-12,C016,Falak Mahajan,Khandwa,Mizoram,Furniture,Laptop,5,30036,10,3396
+ORD0017,2026-02-12,C017,Chaaya Upadhyay,Rewa,Sikkim,Office Supplies,Printer,3,2271,15,5734
+ORD0018,2025-11-13,C018,Nidra Batta,Solapur,Kerala,Electronics,Mobile,4,43665,5,827
+ORD0019,2026-05-17,C019,Radhika Kade,Bhind,Nagaland,Office Supplies,Notebook,3,47227,5,2654
+ORD0020,2025-09-08,C020,Tripti Bhattacharyya,Dehradun,Rajasthan,Electronics,Laptop,2,13795,0,5936
